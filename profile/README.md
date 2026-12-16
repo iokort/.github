@@ -11,29 +11,11 @@
   <a href="mailto:contacto@iokort.com"><strong>Contacto</strong></a>
 </p>
 
-<p align="justify">En <strong>ioKort</strong> desarrollamos aplicaciones móviles, plataformas web y APIs. Aquí compartimos proyectos que puedes explorar desde la interfaz hasta la base de datos, junto con ejercicios para practicar programación.</p>
+<p align="center">Aplicaciones móviles, plataformas web y APIs.</p>
 
-<h2 align="center">Proyectos destacados</h2>
+<h2 align="center"><a href="https://github.com/iokort/Fundamentos-de-Programacion">Fundamentos de Programación</a></h2>
 
-<div align="center">
-<table>
-  <thead>
-    <tr><th align="center">Proyecto</th><th align="center">Qué puedes explorar</th><th align="center">Tecnologías</th></tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td align="center"><a href="https://github.com/iokort/Follow-Motors"><strong>Follow Motors</strong></a></td>
-      <td align="center">El recorrido de una moto por el taller, desde la cita hasta la entrega.</td>
-      <td align="center">ASP.NET Core · Angular<br>Ionic · MySQL</td>
-    </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/iokort/Fundamentos-de-Programacion"><strong>Fundamentos de Programación</strong></a></td>
-      <td align="center">50 ejercicios de lógica, condicionales y ciclos ordenados por dificultad.</td>
-      <td align="center">C# · .NET</td>
-    </tr>
-  </tbody>
-</table>
-</div>
+<p align="center">50 ejercicios de lógica, condicionales y ciclos en C#, ordenados por dificultad.</p>
 
 <h2 align="center">Comunidad</h2>
 
