@@ -1,6 +1,7 @@
 name: Reportar un error
 description: Describe un fallo reproducible o una barrera de accesibilidad.
 title: "[Error] "
+labels: ["bug"]
 body:
   - type: markdown
     attributes:

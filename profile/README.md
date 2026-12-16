@@ -5,6 +5,7 @@
 <p align="center"><strong>ONE DEV COMPANY</strong> &nbsp; / &nbsp; México</p>
 <p align="center">
   <a href="https://iokort.com"><strong>ioKort.com</strong></a> &nbsp; · &nbsp;
+  <a href="https://code.iokort.com"><strong>Catálogo</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/orgs/iokort/repositories?q=visibility%3Apublic"><strong>Repositorios</strong></a> &nbsp; · &nbsp;
   <a href="https://github.com/orgs/iokort/discussions"><strong>Comunidad</strong></a> &nbsp; · &nbsp;
   <a href="mailto:contacto@iokort.com"><strong>Contacto</strong></a>
@@ -29,11 +30,6 @@
       <td align="center"><a href="https://github.com/iokort/Fundamentos-de-Programacion"><strong>Fundamentos de Programación</strong></a></td>
       <td align="center">50 ejercicios de lógica, condicionales y ciclos ordenados por dificultad.</td>
       <td align="center">C# · .NET</td>
-    </tr>
-    <tr>
-      <td align="center"><a href="https://github.com/iokort/gestiaula"><strong>Gestiaula</strong></a></td>
-      <td align="center">Registro y consulta de alumnos desde formularios web.</td>
-      <td align="center">Node.js · Express<br>EJS · MySQL</td>
     </tr>
   </tbody>
 </table>

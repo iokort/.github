@@ -1,6 +1,7 @@
 name: Proponer una mejora
 description: Explica qué tarea se podría resolver mejor.
 title: "[Mejora] "
+labels: ["enhancement"]
 body:
   - type: textarea
     id: necesidad

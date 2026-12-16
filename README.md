@@ -5,7 +5,7 @@
 <h1 align="center">Comunidad y recursos de ioKort</h1>
 
 <p align="center">
-  <a href="profile/README.md">Perfil público</a> · <a href="https://github.com/orgs/iokort/discussions/1">Bienvenida</a> · <a href="https://github.com/iokort/plantilla/generate">Crear un proyecto</a>
+  <a href="profile/README.md">Perfil público</a> · <a href="https://code.iokort.com">Catálogo</a> · <a href="https://github.com/orgs/iokort/discussions/1">Bienvenida</a> · <a href="https://github.com/organizations/iokort/repositories/new?template_name=plantilla&amp;template_owner=iokort">Crear un proyecto</a>
 </p>
 
 <p align="justify">Este repositorio reúne los recursos compartidos de la organización. GitHub muestra las guías y plantillas predeterminadas en los proyectos compatibles que carecen de una versión propia.</p>
