@@ -1,0 +1,12 @@
+{
+  "name": "ioKort · Node.js 24",
+  "description": "Instala con npm ci y ejecuta los scripts de lint, pruebas y compilación disponibles.",
+  "iconName": "octicon package",
+  "categories": [
+    "JavaScript",
+    "TypeScript"
+  ],
+  "filePatterns": [
+    "^package-lock\\.json$"
+  ]
+}

@@ -1,0 +1,31 @@
+name: Reportar un error
+description: Describe un fallo reproducible o una barrera de accesibilidad.
+title: "[Error] "
+body:
+  - type: markdown
+    attributes:
+      value: "Usa ejemplos ficticios. Para reportes de seguridad consulta la [política de seguridad](https://github.com/iokort/.github/blob/main/SECURITY.md)."
+  - type: input
+    id: entorno
+    attributes:
+      label: Versión y entorno
+      description: Indica la versión o el commit, el sistema y el navegador o dispositivo.
+    validations:
+      required: true
+  - type: textarea
+    id: pasos
+    attributes:
+      label: ¿Cómo se reproduce?
+      placeholder: |
+        1. Abrir…
+        2. Seleccionar…
+        3. Observar…
+    validations:
+      required: true
+  - type: textarea
+    id: resultado
+    attributes:
+      label: ¿Qué ocurrió y qué esperabas?
+      description: Incluye el mensaje exacto y una captura anonimizada si ayuda a entenderlo.
+    validations:
+      required: true

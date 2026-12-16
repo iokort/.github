@@ -1,0 +1,12 @@
+{
+  "name": "ioKort · .NET 10",
+  "description": "Restaura, compila y ejecuta pruebas de una solución o un proyecto en la raíz.",
+  "iconName": "octicon code",
+  "categories": [
+    "C#",
+    "F#"
+  ],
+  "filePatterns": [
+    ".*\\.(sln|slnx|csproj|fsproj)$"
+  ]
+}

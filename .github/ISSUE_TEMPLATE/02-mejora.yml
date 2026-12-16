@@ -1,0 +1,23 @@
+name: Proponer una mejora
+description: Explica qué tarea se podría resolver mejor.
+title: "[Mejora] "
+body:
+  - type: textarea
+    id: necesidad
+    attributes:
+      label: ¿Qué problema quieres resolver?
+      description: Describe a quién afecta y cómo realiza la tarea actualmente.
+    validations:
+      required: true
+  - type: textarea
+    id: propuesta
+    attributes:
+      label: ¿Qué resultado propones?
+      description: Incluye un ejemplo que permita comprobar si la mejora funciona.
+    validations:
+      required: true
+  - type: textarea
+    id: alternativas
+    attributes:
+      label: Alternativas y contexto
+      description: Si ya probaste otra solución, explica sus limitaciones.

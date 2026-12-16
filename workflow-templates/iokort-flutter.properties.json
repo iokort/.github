@@ -1,0 +1,11 @@
+{
+  "name": "ioKort · Flutter",
+  "description": "Instala las dependencias, analiza el proyecto y ejecuta las pruebas de Flutter disponibles.",
+  "iconName": "octicon device-mobile",
+  "categories": [
+    "Dart"
+  ],
+  "filePatterns": [
+    "^pubspec\\.yaml$"
+  ]
+}

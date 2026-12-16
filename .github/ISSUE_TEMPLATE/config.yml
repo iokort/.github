@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Preguntas y comunidad
+    url: https://github.com/orgs/iokort/discussions
+    about: Consulta una duda o comparte una idea con la comunidad de ioKort.
+  - name: Reporte privado de seguridad
+    url: https://github.com/iokort/.github/blob/main/SECURITY.md
+    about: Si detectaste una vulnerabilidad, utiliza el canal privado.
